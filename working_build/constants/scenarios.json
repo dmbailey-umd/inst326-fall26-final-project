@@ -1,0 +1,74 @@
+{"money": [
+    {
+        "issue": "Sire, the common folk have ransacked the ports. Shall we raise the taxes?",
+
+        "results": ["yes_results", "no_results"],
+
+        "Yes": {
+            "money": 2,
+            "people": -2
+        },
+
+        "No": {
+            "money": -2,
+            "people": 2
+        }
+    }
+],
+
+"people": [
+    {
+        "issue": "Sire, the drought has withered our crops. Shall we spare the farmers some coin?",
+
+        "results": ["yes_results", "no_results"],
+
+        "Yes": {
+            "people": 2,
+            "money": -1
+        },
+
+        "No": {
+            "people": -2,
+            "money": 1
+        }
+    }
+],
+
+"army": [
+    {
+        "issue": "Sire, our soldiers sleep upon the streets. Shall we grant them quarters?",
+
+        "results": ["yes_results", "no_results"],
+
+        "Yes": {
+            "army": 2,
+            "people": -2
+        }, 
+
+        "No": {
+            "army": -2,
+            "people": 2
+        }
+    }
+],
+
+"church": [
+    {
+        "issue": "Sire, faith has waned among the common folk. Shall we raise more churches?",
+
+        "results": ["yes_results", "no_results"],
+
+        "Yes": {
+            "church": 3,
+            "money": -2,
+            "army": -1
+        }, 
+
+        "No": {
+            "church": -3,
+            "money": 2,
+            "army": 1
+        }
+    }
+]
+}
