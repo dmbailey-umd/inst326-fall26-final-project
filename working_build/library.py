@@ -21,9 +21,10 @@ class Library:
 
         category,current_scenario = random.choice(select_scenarios)
 
-        character = characters["main_character"][character_index[category]]
+        character_name = random.choice(characters[category]["names"])
+        character_title = random.choice(characters[category]["titles"])
 
-        print(f"> {character["name"]}, {character["title"]}: \"{current_scenario["issue"]}\"")
+        print(f"> {character_name}, {character_title}: \"{current_scenario["issue"]}\"")
 
         return current_scenario
 

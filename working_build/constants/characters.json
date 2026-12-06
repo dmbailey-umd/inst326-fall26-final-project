@@ -1,36 +1,111 @@
-{
-    "main_character":[
-        {
-        "name":"D'arce",
-        "title":"The Knight's Commander",
-        "description":"Your one and only commander of the knights she will be overseeing operations for your ARMY. She was once in the Knights of the Midnight Sun.",
-        "character_type":"main_character"
-        },
-        {
-        "name":"Cahara",
-        "title":"The Banker's Treasurer",
-        "description":"The main handler responsible for finances that will be reporting to you regarding MONEY events",
-        "character_type":"main_character"
-        },
-        {
-        "name":"Enki",
-        "title":"The Priest",
-        "description":"The main reporter regarding events in the CHURCH",
-        "character_type":"main_character"
-        },
-        {
-        "name":"Ragnavaldr",
-        "title":"The Spokesperson",
-        "description":"The main character responding to events of the PEOPLE. He's familiar with Nature",
-        "character_type":"main_character"
-        }
-        
+{"people": {
+    "names": [
+        "Milos",
+        "Salain",
+        "Shirin",
+        "Wallace",
+        "Alfred",
+        "Chandos",
+        "Gawain",
+        "Baldwin",
+        "Gareth",
+        "Halfon"
     ],
-    "side_character":[
-        {
-            "name":"Abella",
-            "title":"Blacksmith",
-            "description":"She's the Town's one and only Blacksmith"
-        }
+
+    "titles": [
+        "the Warden",
+        "the Mariner",
+        "the Bailiff",
+        "the Burgess",
+        "the Alderman",
+        "the Portreeve",
+        "the Freeholder",
+        "the Toll-Keeper",
+        "the Master of the Mint",
+        "the Master of the Guild"
     ]
-}
+},
+
+"money": {
+    "names": [
+        "Morne",
+        "Salerno",
+        "Bonatti",
+        "Vitello",
+        "Malvern",
+        "Rabanis",
+        "Miletus",
+        "Phisellos",
+        "Silvester",
+        "Winchester"
+    ],
+
+    "titles": [
+        "the Auditor",
+        "the Broker",
+        "the Die-Sink",
+        "the Cofferer",
+        "the Treasurer",
+        "the Collector",
+        "the Chancellor",
+        "the Chamberlain",
+        "the Collector of Customs",
+        "the Controller of Customs"
+    ]
+},
+
+"army": {
+    "names": [
+        "Arundell",
+        "Grenlay",
+        "Griffin",
+        "Draycot",
+        "Lowther",
+        "Loring",
+        "Marimon",
+        "Burgate",
+        "Stafford",
+        "Hausted"
+    ],
+
+    "titles": [
+        "the Knight",
+        "the Squire",
+        "the Pikeman",
+        "the Banneret",
+        "the Constable",
+        "the Castellan",
+        "the Longbowman",
+        "the Crossbowman",
+        "the Quartermaster",
+        "the Standart-Bearer"
+    ]
+},
+
+"church": {
+    "names": [
+        "Augustine",
+        "Celestine",
+        "Boniface",
+        "Maximos",
+        "Honorius",
+        "Lawrence",
+        "Wulfrick",
+        "Norwich",
+        "Abraham",
+        "Solomon"
+    ],
+
+    "titles": [
+        "the Pope",
+        "the Bishop",
+        "the Deacon",
+        "the Priest",
+        "the Acolyte",
+        "the Hermit",
+        "the Chaplain",
+        "the Cardinal",
+        "the Bell-Ringer",
+        "the Churchwarden"
+    ]
+}}

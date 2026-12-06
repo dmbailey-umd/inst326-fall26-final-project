@@ -1,25 +1,4 @@
-{"money": [
-    {
-        "issue": "Sire, the common folk have ransacked the ports. Shall we raise the taxes?",
-
-        "results": [
-            "Your subjects are scarcely happy about this ruling, however, they are unlikely to try again.", 
-            "Townsfolk parade the streets with meat and mead in hand, singing about their daring raid. "
-        ],
-
-        "Yes": {
-            "money": 2,
-            "people": -2
-        },
-
-        "No": {
-            "money": -2,
-            "people": 2
-        }
-    }
-],
-
-"people": [
+{"people": [
     {
         "issue": "Sire, the drought has withered our crops. Shall we spare the farmers some coin?",
 
@@ -36,6 +15,27 @@
         "No": {
             "people": -2,
             "money": 1
+        }
+    }
+],
+    
+"money": [
+    {
+        "issue": "Sire, the common folk have ransacked the ports. Shall we raise the taxes?",
+
+        "results": [
+            "Your subjects are scarcely happy about this ruling, however, they are unlikely to try again.", 
+            "Townsfolk parade the streets with meat and mead in hand, singing about their daring raid. "
+        ],
+
+        "Yes": {
+            "money": 2,
+            "people": -2
+        },
+
+        "No": {
+            "money": -2,
+            "people": 2
         }
     }
 ],
@@ -82,5 +82,4 @@
             "army": 1
         }
     }
-]
-}
+]}
