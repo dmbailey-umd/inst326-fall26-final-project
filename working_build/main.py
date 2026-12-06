@@ -2,37 +2,38 @@ from player import Player
 from library import Library
 from display import Display
 
-def main():
-    player = Player()
-    library = Library()
-    display = Display()
+class Main:
+    def __init__(self):
+        self.player = Player()
+        self.library = Library()
+        self.display = Display()
 
-    while True:
-        display.draw_display(player)
+        while True:
+            self.display.draw_display(self.player)
 
-        scenario = library.situation_generator("constants/scenarios.json", "constants/characters.json")
+            scenario = self.library.situation_generator("constants/scenarios.json", "constants/characters.json")
 
-        decision = player.input_checking(input("> What is your decision... "))
+            decision = self.player.input_checking(input("> What is your decision... "))
 
-        if decision == "Yes":
-            results = scenario["results"][0]
-        else:
-            results = scenario["results"][1]
+            if decision == "Yes":
+                results = scenario["results"][0]
+            else:
+                results = scenario["results"][1]
 
-        print(f"\"{results}\"")
+            print(f"\"{results}\"")
 
-        library.resource_updater(player, scenario[decision])
+            self.library.resource_updater(self.player, scenario[decision])
 
-        alive = player.is_alive(player)
+            alive = self.player.is_alive(self.player)
 
-        print("\n")
+            print("\n")
 
-        if not alive:
-            display.draw_display(player)
+            if not alive:
+                self.display.draw_display(self.player)
 
-            print("> You have died...")
-            
-            break
+                print("> You have died...")
+
+                break
 
 if __name__ == "__main__":
-    main()
+    Main()
