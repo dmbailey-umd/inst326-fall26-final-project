@@ -28,4 +28,4 @@ class Player:
                 return "No"
             else:
                 print("Invalid... Please try again.")
-                user_input = ("What is your decision?")
+                user_input = input("> What is your decision... ")

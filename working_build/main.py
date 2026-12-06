@@ -12,23 +12,25 @@ def main():
 
         scenario = library.situation_generator("constants/scenarios.json", "constants/characters.json")
 
-        decision = player.input_checking(input("What is your decision?"))
+        decision = player.input_checking(input("> What is your decision... "))
 
         if decision == "Yes":
             results = scenario["results"][0]
         else:
             results = scenario["results"][1]
 
-        print(results)
+        print(f"\"{results}\"")
 
         library.resource_updater(player, scenario[decision])
 
         alive = player.is_alive(player)
 
+        print("\n")
+
         if not alive:
             display.draw_display(player)
 
-            print("You have died...")
+            print("> You have died...")
             
             break
 

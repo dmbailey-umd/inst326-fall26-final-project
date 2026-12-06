@@ -23,8 +23,7 @@ class Library:
 
         character = characters["main_character"][character_index[category]]
 
-        print(f"{character["name"]}, {character["title"]}:")
-        print(current_scenario["issue"])
+        print(f"> {character["name"]}, {character["title"]}: \"{current_scenario["issue"]}\"")
 
         return current_scenario
 

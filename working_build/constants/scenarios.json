@@ -2,7 +2,10 @@
     {
         "issue": "Sire, the common folk have ransacked the ports. Shall we raise the taxes?",
 
-        "results": ["yes_results", "no_results"],
+        "results": [
+            "Your subjects are scarcely happy about this ruling, however, they are unlikely to try again.", 
+            "Townsfolk parade the streets with meat and mead in hand, singing about their daring raid. "
+        ],
 
         "Yes": {
             "money": 2,
@@ -20,7 +23,10 @@
     {
         "issue": "Sire, the drought has withered our crops. Shall we spare the farmers some coin?",
 
-        "results": ["yes_results", "no_results"],
+        "results": [
+            "Following harvests are plentiful, the spoils of the season are shared will all of your subjects.", 
+            "Your chamberlains dine on fine boars and swans that evening while the townsfolk wait in scorn. "
+        ],
 
         "Yes": {
             "people": 2,
@@ -38,7 +44,10 @@
     {
         "issue": "Sire, our soldiers sleep upon the streets. Shall we grant them quarters?",
 
-        "results": ["yes_results", "no_results"],
+        "results": [
+            "Relying on the townsfolk to feed soldiers and horses turns to be a ruinous burden on them.", 
+            "Knights and nobles alike scathingly make due on the bare dirt while rethinking their loyalties."
+        ],
 
         "Yes": {
             "army": 2,
@@ -56,7 +65,10 @@
     {
         "issue": "Sire, faith has waned among the common folk. Shall we raise more churches?",
 
-        "results": ["yes_results", "no_results"],
+        "results": [
+            "Churches are erected in the king's name, the faithful write choirs about your generosity.", 
+            "Shall the townsfolk do anything heathenous, the church swears to hold you accountable. "
+        ],
 
         "Yes": {
             "church": 3,
