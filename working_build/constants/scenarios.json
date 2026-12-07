@@ -1,12 +1,12 @@
 {"people": [
     {
+        "issue_title":"Drought",
         "issue": "Sire, the drought has withered our crops. Shall we spare the farmers some coin?",
 
         "results": [
             "Following harvests are plentiful, the spoils of the season are shared will all of your subjects.", 
             "Your chamberlains dine on fine boars and swans that evening while the townsfolk wait in scorn. "
         ],
-
         "Yes": {
             "people": 2,
             "money": -1
@@ -16,11 +16,48 @@
             "people": -2,
             "money": 1
         }
+    },
+    {
+        "issue_title":"Black Plague",
+        "issue": "A horrid case of the black plague has swept your nation and you lost 5 PEOPLE. It's a miracle that only half of your nation has died.\nShould we focus on the CHURCH for religious affirmations",
+
+        "results": [
+            "You focus on religious divinations in these tough times. You gained 3 CHURCH",
+            "You spent MONEY on feeding your ARMY and PEOPLE. The Scraps were hard to come by but you manage to feed your people in these hard times."
+        ],
+        "Yes": {
+            "people": -5,
+            "church":3 
+        },
+
+        "No": {
+            "people": -2,
+            "money": -3
+        }
+    },
+    {
+        "issue_title":"Famine",
+        "issue": "A horrid case of the Famine has swept your nation and you lost 3 PEOPLE. \nShould we spend money to improve our food?",
+        "results": [
+            "You focus on growing more crops on your farms. We managed to feed our nation a bit better",
+            "You decide to save some money. You lost some people and army."
+        ],
+        "Yes": {
+            "people": -1,
+            "money": -3
+        },
+
+        "No": {
+            "people": -2,
+            "army":-2
+        }
     }
-],
     
+],
+
 "money": [
     {
+        "issue_title":"Ransacked Ports",
         "issue": "Sire, the common folk have ransacked the ports. Shall we raise the taxes?",
 
         "results": [
@@ -37,11 +74,49 @@
             "money": -2,
             "people": 2
         }
+    },
+    {
+        "issue_title":"Shady Person",
+        "issue":"A random person requests to have an audience with you... something feels off about this person as he drops his books. Should we have an audience with this suspicuous person?",
+        "results":["You allow the audience with this shady individual. He pays the fee required for an audence and simply asks where the local mine was.","The shady looking individual feels offended that you refused him. He steals 3 GOLD for feeling disrespected"],
+        "Yes":{
+            "money":1
+        },
+        "No":{
+            "money":-3
+        }
+    },
+    {
+        "issue_title":"The Jester",
+        "issue":"A random jester appears and asks if you can pay some MONEY in return for something nice or evil...",
+        "results":["The Jester reveals his secret surprise. A magical blooming flower you can use to rejunvenate your army","The shady looking individual feels offended that you refused him. He steals 1 GOLD for feeling disrespected and flees wreaking havoc in your city"],
+        "Yes":{
+            "money":1,
+            "army":3
+        },
+        "No":{
+            "money":-1,
+            "army":-1,
+            "people":-1,
+            "church":-1
+        }
+    },
+    {
+        "issue_title":"Foreign Trade Deal",
+        "issue":"A foreign civilization requests to trade 3 MONEY for some Food and weapons. Do you agree to the trade?",
+        "results":["The foreign nation is honored by your trade deal","The trade does not come through and the foreign nation feels offended."],
+        "Yes":{
+            "money":-3,
+            "army":2,
+            "people":3
+        },
+        "No":{}
     }
 ],
 
 "army": [
     {
+        "issue_title":"Street Soldiers",
         "issue": "Sire, our soldiers sleep upon the streets. Shall we grant them quarters?",
 
         "results": [
@@ -58,11 +133,63 @@
             "army": -2,
             "people": 2
         }
+    },
+    {
+        "issue_title":"Army Training Paranoia",
+        "issue": "You grow paranoid of a possible enemy nation attacking your civilization. Do you want to expend PEOPLE to increase your ARMY?",
+        "results": [
+            "You train your army in the event of a possible enemy invasion. Your ARMY increased and your PEOPLE decreased", 
+            "It must have been a hallucination. It was all in your mind. Maybe this thought will come back to haunt you later. Who knows?"
+        ],
+
+        "Yes": {
+            "army": 2,
+            "people": -2
+        }, 
+
+        "No": {}
+    },
+    {
+        "issue_title":"The Blacksmith",
+        "issue": "A Blacksmith asking for MONEY to make weapons for the ARMY will result in MONEY decreasing and support of the ARMY increasing",
+        "results": [
+            "You increase the strength of your weapons with the Blacksmith", 
+            "The Blacksmith's feelings were hurt. Oh well its alright or is it?"
+        ],
+
+        "Yes": {
+            "army": 3,
+            "money": -2
+        }, 
+
+        "No": {
+            "church":-1
+        }
+    },
+    {
+        "issue_title":"Army Invasion",
+        "issue": "A Strong Enemy has invaded your nation and both your armies clash and it ends in a draw. Your nation's Faith is also at an all time low.\nShould we recover from this invasion by focusing on our PEOPLE instead of our CHURCH?",
+        "results": [
+            "You manage to defend yourselves from the enemies. But it still hurt a bit. It's a miracle your nation is still alive...\nYou focus on feeding your PEOPLE but people start losing faith in the CHURCH", 
+            "You manage to defend yourselves from the invasion. But it still hurt a bit.\nYou instead to choose to focus your nation's CHURCH."
+        ],
+
+        "Yes": {
+            "army": -4,
+            "church":-2
+        }, 
+
+        "No": {
+            "army": -4,
+            "money": -2
+        }
     }
+
 ],
 
 "church": [
     {
+        "issue_title":"Waning Faith",
         "issue": "Sire, faith has waned among the common folk. Shall we raise more churches?",
 
         "results": [
@@ -81,5 +208,38 @@
             "money": 2,
             "army": 1
         }
-    }
+    },
+    {
+        "issue_title":"False Prophet",
+        "issue":"One of your priest warns you that there's a man claiming to be god. Should we launch an investigation into the church for 1 GOLD?",
+        "results":["You manage to capture the False Prophet","You ignore the calls for the false prophet. The false prophet damages your nation's church."],
+        "Yes":{
+            "church":1,
+            "gold":-1
+        },
+        "No":{
+            "church":-3
+        }
+
+    },
+    {
+        "issue_title":"Holy War",
+        "issue": "Religious Conflcits arise and a civilization with another religion has invades your nation.\nBoth your armies clash and it ends in a draw.\nYou can trade civilization's goods with your neighbors for more gold.\nShould we recover from this invasion by trading with our Neighboring Civilization?",
+        "results": [
+            "You manage to defend yourselves from the enemies. Not only did you lose your army, you civilization loses some faith too . It's a miracle your nation is still alive...\nYou focus on feeding your PEOPLE but people start losing faith in the CHURCH", 
+            "You manage to defend yourselves from the invasion. But it still hurt a bit.\nYou instead to choose to focus your nation's CHURCH."
+        ],
+
+        "Yes": {
+            "army": -3,
+            "church":2,
+            "money":-3
+        }, 
+
+        "No": {
+            "army": -3,
+            "church":-3,
+            "people": 2
+        }
+    },
 ]}

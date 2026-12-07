@@ -20,11 +20,12 @@ class Library:
                 select_scenarios.append((category,event_data))
 
         category,current_scenario = random.choice(select_scenarios)
-
         character_name = random.choice(characters[category]["names"])
         character_title = random.choice(characters[category]["titles"])
 
-        print(f"> {character_name}, {character_title}: \"{current_scenario["issue"]}\"")
+        #Formatted to 
+        # >(Drought) D'arce, The Knight:\n "Sire, the drought has withered our crops. Shall we spare the farmers some coin?"
+        print(f"> ({current_scenario["issue_title"]}) {character_name}, {character_title}:\n\"{current_scenario["issue"]}\"")
 
         return current_scenario
 

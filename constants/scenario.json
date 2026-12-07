@@ -1,7 +1,7 @@
 {
     "Church":{
         "false_prophet":{
-            "dialogue":"One of your priest arns you that there's a man claiming to be god. Should we launch an investigation into the church for 10 GOLD?",
+            "dialogue":"One of your priest warns you that there's a man claiming to be god. Should we launch an investigation into the church for 10 GOLD?",
             "choices":["Yes","No"],
             "results":["It was a false alarm. There was no person claiming to be god","You Ignore the warnings of the priests"],
             "effects":[[-10,0,0,0],[]],
