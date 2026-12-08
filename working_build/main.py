@@ -3,7 +3,32 @@ from library import Library
 from display import Display
 
 class Main:
+    """
+    Author(s):
+        Mac Bailey
+
+    Class controlling the main game loop, and this game loop uses class composition
+    to combine the functionality provided by the Player, Library, and Display classes.
+     
+    Attributes:
+        self.player (Player): Instance of Player, manages the player's resources and status.
+        self.library (Library): Instance of Library, generates issues and updates resources.
+        self.display (Display): Instance of Display, displays the resources to the terminal.
+    """
+
     def __init__(self):
+        """
+        Author(s):
+            Mac Bailey
+
+        Initializes the main game controller by creating instances of Player, Library, and Display.
+        
+        Attributes:
+            self.player (Player): Instance of Player.
+            self.library (Library): Instance of Library.
+            self.display (Display): Instance of Display.
+        """
+
         self.player = Player()
         self.library = Library()
         self.display = Display()
@@ -16,14 +41,24 @@ class Main:
         Technique(s):
             Class Composition
         
+        Runs the main game loop to repeatedly display the player's resources, generate
+        scenarios, receive inputs, determine outcomes, and change resources. Will run
+        as long as the player is not dead, and if the resource minimums or maximums
+        are reached, then a death message is displayed and the main game loop breaks.
+
         Args:
+            None.
 
         Returns:
+            None.
 
         Raises:
+            None.
 
         Side Effects:
-
+            Calls the Player, Library and Display classes which all print various
+            information to the terminal about the current state of the run. Will
+            ask for inputs, and terminates the main game loop when players die. 
         """
 
         while True:

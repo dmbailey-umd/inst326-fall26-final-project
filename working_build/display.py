@@ -1,13 +1,16 @@
 class Display:
     """
+    Author(s):
+        Mac Bailey
+
     Class controlling the display that is printed to the terminal representing the resources
     of the player. Display is drawn following the start of the game and after every scenario.
 
     Attributes:
-        upper_bar_boundary (int): Top row index of the display's internal resource bars 
-        lower_bar_boundary (int): Botton row index of the display internal resource bars
-        starting_location (list): Starting column indices for each of the resource bars
-        resource_display (str): Template of the display containing empty resource bars
+        upper_bar_boundary (int): Top row index of the display's internal resource bars.
+        lower_bar_boundary (int): Botton row index of the display internal resource bars.
+        starting_location (list): Starting column indices for each of the resource bars.
+        resource_display (str): Template of the display containing empty resource bars.
     """
 
     upper_bar_boundary = 10
@@ -65,10 +68,10 @@ class Display:
             player (Player): Instance containing the player's active amount of resources. 
 
         Returns:
-            None
+            None.
 
         Raises:
-            None
+            None.
 
         Side Effects:
             Prints a display to the terminal following each call. Before a display prints, it is effectively
