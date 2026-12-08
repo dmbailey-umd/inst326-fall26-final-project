@@ -69,11 +69,12 @@ class Library:
         #Then check that the updated value is not >10 or <0
         for resource, value in resource_updates.items():
             resource_values[resource] += value
-            if resource_values[resource] > 10:
-                resource_values[resource] = 10
-            if resource_values[resource] < 1:
-                resource_values[resource] = 1
-
+            resource_values[resource] = (
+                10 if resource_values[resource] > 10
+                else 1 if resource_values[resource] < 1
+                else resource_values[resource]
+            )
+            
         #Update the values of the resources
         player.people = resource_values["people"]
         player.money = resource_values["money"]
