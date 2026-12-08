@@ -26,7 +26,7 @@
             "You spent MONEY on feeding your ARMY and PEOPLE. The Scraps were hard to come by but you manage to feed your people in these hard times."
         ],
         "Yes": {
-            "people": -5,
+            "people": -2,
             "church":3 
         },
 
@@ -175,7 +175,7 @@
         ],
 
         "Yes": {
-            "army": -4,
+            "army": -3,
             "church":-2
         }, 
 
@@ -241,5 +241,5 @@
             "church":-3,
             "people": 2
         }
-    },
+    }
 ]}

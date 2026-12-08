@@ -42,10 +42,7 @@ class Display:
         for bar in range(4):
             current_value = player_values[bar]
 
-            if current_value < 0:
-                current_value = 0
-            if current_value > 10:
-                current_value = 10
+            current_value = 0 if current_value < 0 else (10 if current_value > 10 else current_value)
 
             start_location = self.starting_location[bar]
 
