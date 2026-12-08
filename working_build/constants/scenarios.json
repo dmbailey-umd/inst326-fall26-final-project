@@ -106,7 +106,7 @@
         "issue":"A foreign civilization requests to trade 3 MONEY for some Food and weapons. Do you agree to the trade?",
         "results":["The foreign nation is honored by your trade deal","The trade does not come through and the foreign nation feels offended."],
         "Yes":{
-            "money":-3,
+            "money":-2,
             "army":2,
             "people":3
         },
@@ -175,12 +175,12 @@
         ],
 
         "Yes": {
-            "army": -3,
+            "army": -2,
             "church":-2
         }, 
 
         "No": {
-            "army": -4,
+            "army": -2,
             "money": -2
         }
     }
@@ -204,7 +204,7 @@
         }, 
 
         "No": {
-            "church": -3,
+            "church": -2,
             "money": 2,
             "army": 1
         }
@@ -215,10 +215,10 @@
         "results":["You manage to capture the False Prophet","You ignore the calls for the false prophet. The false prophet damages your nation's church."],
         "Yes":{
             "church":1,
-            "gold":-1
+            "money":-1
         },
         "No":{
-            "church":-3
+            "church":-2
         }
 
     },
@@ -231,14 +231,14 @@
         ],
 
         "Yes": {
-            "army": -3,
+            "army": -2,
             "church":2,
-            "money":-3
+            "money":-2
         }, 
 
         "No": {
-            "army": -3,
-            "church":-3,
+            "army": -2,
+            "church":-2,
             "people": 2
         }
     }

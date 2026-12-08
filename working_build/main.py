@@ -8,6 +8,24 @@ class Main:
         self.library = Library()
         self.display = Display()
 
+    def main(self):
+        """
+        Author(s):
+            Mac Bailey
+
+        Technique(s):
+            Class Composition
+        
+        Args:
+
+        Returns:
+
+        Raises:
+
+        Side Effects:
+
+        """
+
         while True:
             self.display.draw_display(self.player)
 
@@ -36,4 +54,5 @@ class Main:
                 break
 
 if __name__ == "__main__":
-    Main()
+    game = Main()
+    game.main()
