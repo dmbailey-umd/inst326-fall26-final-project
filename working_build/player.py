@@ -4,6 +4,7 @@ class Player:
         self.money = 5
         self.army = 5
         self.church = 5
+        self.score = 0
 
     def is_alive(self, player):
         min_threshold = 1
@@ -46,3 +47,26 @@ class Player:
             else:
                 print("Invalid... Please try again.")
                 user_input = input("> What is your decision... ")
+    
+    def score_counter(self, player, alive=True):
+        """ Counts the number of turns a player is alive. Each turn a player is
+        still alive awards one point. Prints the final score 
+        
+        Args:
+            player: The player whose score is being counted
+            alive: Whether or not the player is still alive
+        
+        Returns:
+            int: The player's total score
+            
+        Side effects:
+            Prints the player's final score when alive = False.
+        """
+        alive = player.is_alive(player)
+        
+        if alive:
+            player.score += 1
+            
+        else:
+            print(f"Game over! You survived {player.score} rounds.")
+            return player.score
