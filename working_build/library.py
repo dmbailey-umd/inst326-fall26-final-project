@@ -68,10 +68,10 @@ class Library:
         #with the correct value, making sure that the value in between 1 and 10
         for resource, value in resource_updates.items():
             resource_values[resource] += value
-            if resource_values[resource] > 10:
-                resource_values[resource] = 10
-            if resource_values[resource] < 1:
-                resource_values[resource] = 1
+            if resource_values[resource] > 11:
+                resource_values[resource] = 11
+            if resource_values[resource] < 0:
+                resource_values[resource] = 0
                 
     
         #Update the values of the resources
