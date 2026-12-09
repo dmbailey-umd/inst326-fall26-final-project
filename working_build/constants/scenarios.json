@@ -26,13 +26,17 @@
             "You spent MONEY on feeding your ARMY and PEOPLE. The Scraps were hard to come by but you manage to feed your people in these hard times."
         ],
         "Yes": {
-            "people": -5,
-            "church":3 
+            "people": -4,
+            "church":3,
+            "money":-2,
+            "army":-3
         },
 
         "No": {
             "people": -2,
-            "money": -3
+            "money": -3,
+            "church": -2,
+            "army":-2
         }
     },
     {
@@ -242,4 +246,24 @@
             "people": 2
         }
     },
+    {
+        "issue_title":"Holy War",
+        "issue": "Religious Conflcits arise and a civilization with another religion has invades your nation.\nBoth your armies clash and it ends in a draw.\nYou can trade civilization's goods with your neighbors for more gold.\nShould we recover from this invasion by trading with our Neighboring Civilization?",
+        "results": [
+            "You manage to defend yourselves from the enemies. Not only did you lose your army, you civilization loses some faith too . It's a miracle your nation is still alive...\nYou focus on feeding your PEOPLE but people start losing faith in the CHURCH", 
+            "You manage to defend yourselves from the invasion. But it still hurt a bit.\nYou instead to choose to focus your nation's CHURCH."
+        ],
+
+        "Yes": {
+            "army": -3,
+            "church":2,
+            "money":-3
+        }, 
+
+        "No": {
+            "army": -3,
+            "church":-3,
+            "people": 2
+        }
+    }
 ]}

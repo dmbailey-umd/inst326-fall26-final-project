@@ -12,7 +12,8 @@ class Main:
             self.display.draw_display(self.player)
 
             scenario = self.library.situation_generator("constants/scenarios.json", "constants/characters.json")
-
+            #I want to switch inputs to 0 or 1 or 2
+            #Like "input" scenarios allow you to donate various amount of points
             decision = self.player.input_checking(input("> What is your decision... "))
 
             if decision == "Yes":

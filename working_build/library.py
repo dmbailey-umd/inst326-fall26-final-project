@@ -2,17 +2,19 @@ import json
 import random
 
 class Library:
-    def situation_generator(self, scen_path, char_path):
+    def readFile(self,file_path:str):
         try:
-            with open(scen_path,"r",encoding="utf-8") as file:
-                scenario = json.load(file)
-            with open(char_path,"r",encoding="utf-8") as file:
-                characters = json.load(file)
-
+            with open(file_path,"r",encoding="utf-8") as file:
+                return json.load(file)
         except FileNotFoundError:
             raise FileNotFoundError("File not found")
 
-        character_index = {"army": 0, "money": 1, "church": 2, "people": 3}
+    def situation_generator(self, scen_path, char_path):
+        #read paths first
+        scenario = self.readFile(scen_path)
+        characters = self.readFile(char_path)
+
+        #character_index = {"army": 0, "money": 1, "church": 2, "people": 3}
         select_scenarios = []
 
         for category,events in scenario.items():
@@ -22,9 +24,9 @@ class Library:
         category,current_scenario = random.choice(select_scenarios)
         character_name = random.choice(characters[category]["names"])
         character_title = random.choice(characters[category]["titles"])
-
-        #Formatted to 
-        # >(Drought) D'arce, The Knight:\n "Sire, the drought has withered our crops. Shall we spare the farmers some coin?"
+        #Reformatted title to
+        #(Event Name) Character_Name, Title: 
+        #Issue Text Here
         print(f"> ({current_scenario["issue_title"]}) {character_name}, {character_title}:\n\"{current_scenario["issue"]}\"")
 
         return current_scenario
