@@ -69,11 +69,10 @@ class Player:
         Side effects:
             Prints the player's final score when alive = False.
         """
-        alive = player.is_alive(player)
         
+        alive = self.is_alive(player)
+
         if alive:
-            player.score += 1
-            
+            player.score = player.score + 1
         else:
-            print(f"Game over! You survived {player.score} rounds.")
             return player.score

@@ -1,3 +1,5 @@
+import os 
+
 from player import Player
 from library import Library
 from display import Display
@@ -61,31 +63,66 @@ class Main:
             ask for inputs, and terminates the main game loop when players die. 
         """
 
+        print("------------------------------------------------------------------------------------------")
+        print("There is a gravestone of a long forgotten king that stands before you, and a crown sits at your feet. Do you take the crown?")
+        print("------------------------------------------------------------------------------------------")
+
+        if self.player.input_checking((input("> What is your decision... "))) == "No":
+            return
+
         while True:
-            self.display.draw_display(self.player)
+            self.player = Player()
+            alive = True
 
-            scenario = self.library.situation_generator("constants/scenarios.json", "constants/characters.json")
+            while alive:
+                if os.name == "nt":
+                    os.system("cls")
+                else:
+                    os.system("clear")
 
-            decision = self.player.input_checking(input("> What is your decision... "))
-
-            if decision == "Yes":
-                results = scenario["results"][0]
-            else:
-                results = scenario["results"][1]
-
-            print(f"\"{results}\"")
-
-            self.library.resource_updater(self.player, scenario[decision])
-
-            alive = self.player.is_alive(self.player)
-
-            print("\n")
-
-            if not alive:
                 self.display.draw_display(self.player)
 
-                print("> You have died...")
+                print("------------------------------------------------------------------------------------------")
+                scenario = self.library.situation_generator("constants/scenarios.json", "constants/characters.json")
+                print("------------------------------------------------------------------------------------------")
 
+                decision = self.player.input_checking(input("> What is your decision... "))
+
+                if decision == "Yes":
+                    results = scenario["results"][0]
+                else:
+                    results = scenario["results"][1]
+
+                print(f"\n\"{results}\"")
+
+                self.library.resource_updater(self.player, scenario[decision])
+
+                alive = self.player.is_alive(self.player)
+                self.player.score_counter(self.player)
+
+                input("\n> Press ENTER to continue...")
+
+            if os.name == "nt":
+                os.system("cls")
+            else:
+                os.system("clear")
+
+            self.display.draw_display(self.player)
+
+            print("------------------------------------------------------------------------------------------")
+            input("> You have died... Press ENTER to continue...")
+            print("------------------------------------------------------------------------------------------")
+
+            if os.name == "nt":
+                os.system("cls")
+            else:
+                os.system("clear")
+
+            print("------------------------------------------------------------------------------------------")
+            print(f"There is a gravestone of a long forgotten king that stands before you, his rule lasted for {self.player.score} years. Do you take the crown?")
+            print("------------------------------------------------------------------------------------------")
+
+            if self.player.input_checking(input("> What is your decision... ")) == "No":
                 break
 
 if __name__ == "__main__":
