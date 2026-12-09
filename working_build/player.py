@@ -11,8 +11,8 @@ class Player:
         max_threshold = 10
 
         resources = [player.people, player.money, player.army, player.church]
-
-        for resource in resources:
+        people, money, army, church = resources
+        for resource in people,money,army,church:
             if resource < min_threshold:
                 return False
             elif resource > max_threshold:
@@ -21,16 +21,23 @@ class Player:
     
     def exceeds_threshold(self,player):
         """Checks if a player has too many resources for atleast 3 turns
+
         Args:
             player: The player of the game and their resources
+
         Returns:
             bool: True if the player has too many resources for too long then they exceed the threshold
             bool: False if the player doesn't exceed resource limit for atleast 3 turns  
         """
         max_threshold = 10
         resources = [player.people, player.money, player.army, player.church]
+        highest_resource = max(resources, key=lambda resource: resource)
 
-        player.over_allowed_turns =  player.over_allowed_turns + 1 if max(resources) > max_threshold else 0
+        if highest_resource == max_threshold:
+            player.over_allowed_turns +=1
+        else:
+            player.over_allowed_turns = 0
+
         for resource in resources:
             if player.over_allowed_turns >= 3:
                 return True
