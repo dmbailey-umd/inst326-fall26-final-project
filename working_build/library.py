@@ -8,8 +8,16 @@ class Library:
     handle the scenario.
     """
     
-    
     def readFile(self,file_path:str):
+        """
+        Author: Ethan Choi
+        The purpose of this method is to read the JSON contents from the File into the envionrment
+        and to load for the situation generator. (I know it says :str on it I put that there)
+        Arg: 
+        - file_path(str): The File Path's required to load the JSON data
+        Side effects: Read's in a File given by the path if applicable
+        Raises: FileNotFoundError if the File is not Found or incorrect file path 
+        """
         try:
             with open(file_path,"r",encoding="utf-8") as file:
                 return json.load(file)
@@ -17,6 +25,16 @@ class Library:
             raise FileNotFoundError("File not found")
 
     def situation_generator(self, scen_path, char_path):
+        """
+        Author:
+            Ethan Choi
+        The purpose of this function is to load in the situation's the will be loaded for the overall game. 
+        There will be scenarios and character paths loaded on both ends. 
+        Args: 
+        - scen_path: Scenario Path, the file path containing the scenarios
+        - char_path: Character Path, the file path containing the character path
+        
+        """
         #read paths first
         scenario = self.readFile(scen_path)
         characters = self.readFile(char_path)

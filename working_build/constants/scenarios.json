@@ -18,6 +18,26 @@
         }
     },
     {
+        "issue_title":"Golden Age",
+        "issue": "The crops and plants have been floursihing and harvests have been abundantly growing. Would you like to spend money improving your nation's church and army?",
+
+        "results": [
+            "Following harvests are plentiful, the spoils of the season are shared will all of your subjects.", 
+            "Your chamberlains dine on fine boars and swans that evening while the townsfolk wait in scorn. "
+        ],
+        "Yes": {
+            "people": 4,
+            "money": 2,
+            "army":3,
+            "church":3
+        },
+
+        "No": {
+            "people": 4,
+            "money": 5
+        }
+    },
+    {
         "issue_title":"Black Plague",
         "issue": "A horrid case of the black plague has swept your nation and you lost 5 PEOPLE. It's a miracle that only half of your nation has died.\nShould we focus on the CHURCH for religious affirmations",
 
@@ -26,15 +46,10 @@
             "You spent MONEY on feeding your ARMY and PEOPLE. The Scraps were hard to come by but you manage to feed your people in these hard times."
         ],
         "Yes": {
-<<<<<<< HEAD
             "people": -4,
             "church":3,
             "money":-2,
             "army":-3
-=======
-            "people": -2,
-            "church":3 
->>>>>>> 0fb6296246fc1f1db81cc01528ddcbfc5ce8d30f
         },
 
         "No": {
@@ -60,7 +75,43 @@
             "people": -2,
             "army":-2
         }
+    },
+    {
+        "issue_title":"Revolt",
+        "issue": "Your people begin to revolt against your nation. Should we spend some money now to improve our local resources?",
+        "results": [
+            "You spend a significant focus on your nation's local resources such as farms, wells and housing. Your people feel calmed",
+            "You decide to save on your money despite your nation's efforts to plead for a better life.\nYour people are livid at this thought and revolt and pillage your nation. You just straight up lost your nation..."
+        ],
+        "Yes": {
+            "money": -4
+        },
+
+        "No": {
+            "people": -9,
+            "army":-9,
+            "money":-9,
+            "church":-9
+        }
+    },
+    {
+        "issue_title": "The Orphanage",
+        "issue": "Sire, the orphanage is overflowing with children who have lost their families. Should we spend money to expand it?",
+        "results": [
+            "You fund the construction of a new orphanage. The children are given shelter and the people praise your generosity.",
+            "You refuse to spend the kingdom's gold. The orphanage struggles to care for the children, but your treasury remains untouched."
+        ],
+        "Yes": {
+            "people": 3,
+            "money": -2,
+            "church": 1
+        },
+        "No": {
+            "people": -2,
+            "money": 1
+        }
     }
+
     
 ],
 
@@ -100,13 +151,13 @@
         "issue":"A random jester appears and asks if you can pay some MONEY in return for something nice or evil...",
         "results":["The Jester reveals his secret surprise. A magical blooming flower you can use to rejunvenate your army","The shady looking individual feels offended that you refused him. He steals 1 GOLD for feeling disrespected and flees wreaking havoc in your city"],
         "Yes":{
-            "money":1,
+            "money":-3,
             "army":3
         },
         "No":{
-            "money":-1,
+            "money":-2,
             "army":-1,
-            "people":-1,
+            "people":-2,
             "church":-1
         }
     },
@@ -120,6 +171,39 @@
             "people":3
         },
         "No":{}
+    },
+    {
+    "issue_title": "The Royal Mint",
+    "issue": "Sire, our royal mint proposes creating new coins to stimulate trade. However, the process will require a considerable investment. Shall we approve it?",
+    "results": [
+        "The royal mint begins producing coins. Trade flourishes and merchants celebrate the increased availability of currency.",
+        "You reject the proposal. Your treasury remains secure, but merchants complain about the shortage of currency."
+    ],
+    "Yes": {
+        "money": -2,
+        "people": 2,
+        "church": 1
+    },
+    "No": {
+        "money": 2,
+        "people": -1
+    }
+    },
+    {
+        "issue_title": "The Merchant's Debt",
+        "issue": "A wealthy merchant owes the crown a considerable sum of gold. He promises to repay it if granted another month. Should we give him more time?",
+        "results": [
+            "The merchant is grateful for your patience and repays part of his debt. Trade continues throughout the kingdom.",
+            "You demand immediate payment. The merchant pays his debt but closes his businesses and dismisses several workers."
+        ],
+        "Yes": {
+            "money": 2,
+            "people": 2
+        },
+        "No": {
+            "money": 4,
+            "people": -2
+        }
     }
 ],
 
@@ -192,6 +276,41 @@
             "army": -2,
             "money": -2
         }
+    },
+    {
+    "issue_title": "The Retired General",
+    "issue": "Sire, a retired general has offered to return to service and train our soldiers. However, he demands payment for his services. Shall we accept?",
+    "results": [
+        "The general returns to service and shares his experience with the soldiers. Their morale improves considerably.",
+        "You decline his offer. The general retires peacefully, although some soldiers question your commitment to their training."
+    ],
+    "Yes": {
+        "army": 3,
+        "money": -2,
+        "people": 1
+    },
+    "No": {
+        "money": 1,
+        "army": -1
+    }
+    },
+    {
+        "issue_title": "Soldiers' Wages",
+        "issue": "Your soldiers complain that their wages have not been increased in years. They threaten to abandon their posts unless something is done. Should we increase their pay?",
+        "results": [
+            "You increase the soldiers' wages. Their loyalty improves, although the royal treasury takes a hit.",
+            "You refuse their demands. The treasury remains stable, but several soldiers abandon their posts."
+        ],
+        "Yes": {
+            "army": 2,
+            "money": -3,
+            "people": 1
+        },
+        "No": {
+            "army": -3,
+            "money": 2,
+            "people": -1
+        }
     }
 
 ],
@@ -250,28 +369,58 @@
             "church":-2,
             "people": 2
         }
-<<<<<<< HEAD
     },
     {
-        "issue_title":"Holy War",
-        "issue": "Religious Conflcits arise and a civilization with another religion has invades your nation.\nBoth your armies clash and it ends in a draw.\nYou can trade civilization's goods with your neighbors for more gold.\nShould we recover from this invasion by trading with our Neighboring Civilization?",
+    "issue_title": "The Great Cathedral",
+    "issue": "Sire, the High Priest requests funding to construct a magnificent cathedral in the capital. Should we finance its construction?",
+    "results": [
+        "The cathedral is constructed, attracting pilgrims from distant lands. The faithful praise your devotion.",
+        "You deny the request. The treasury is preserved, but the clergy question your commitment to the faith."
+    ],
+    "Yes": {
+        "church": 3,
+        "money": -3,
+        "people": 1
+    },
+    "No": {
+        "church": -2,
+        "money": 2,
+        "people": -1
+    }
+    },
+    {
+        "issue_title": "The Traveling Monk",
+        "issue": "A traveling monk arrives at your court, claiming he can restore the people's faith through public sermons. He requests permission to travel across the kingdom. Should we allow him?",
         "results": [
-            "You manage to defend yourselves from the enemies. Not only did you lose your army, you civilization loses some faith too . It's a miracle your nation is still alive...\nYou focus on feeding your PEOPLE but people start losing faith in the CHURCH", 
-            "You manage to defend yourselves from the invasion. But it still hurt a bit.\nYou instead to choose to focus your nation's CHURCH."
+            "The monk travels across the kingdom, spreading his teachings. Many citizens rediscover their faith.",
+            "You refuse his request. The monk leaves peacefully, but some believers feel their concerns have been ignored."
         ],
-
         "Yes": {
-            "army": -3,
-            "church":2,
-            "money":-3
-        }, 
-
+            "church": 2,
+            "people": 2,
+            "money": -1
+        },
         "No": {
-            "army": -3,
-            "church":-3,
-            "people": 2
+            "church": -1,
+            "money": 1
         }
-=======
->>>>>>> 0fb6296246fc1f1db81cc01528ddcbfc5ce8d30f
+    },
+    {
+        "issue_title": "Religious Festival",
+        "issue": "Sire, the clergy wishes to organize a grand religious festival for the entire kingdom. It would bring the people together, but the celebrations will cost gold. Shall we approve?",
+        "results": [
+            "The festival is a tremendous success. Citizens gather in celebration and the church gains considerable influence.",
+            "You cancel the festival to preserve the treasury. The clergy accepts your decision, although the people miss the celebrations."
+        ],
+        "Yes": {
+            "church": 2,
+            "people": 3,
+            "money": -2
+        },
+        "No": {
+            "money": 2,
+            "church": -1,
+            "people": -1
+        }
     }
 ]}

@@ -74,38 +74,18 @@ class Main:
             self.player = Player()
             alive = True
 
-<<<<<<< HEAD
-            scenario = self.library.situation_generator("constants/scenarios.json", "constants/characters.json")
-            #I want to switch inputs to 0 or 1 or 2
-            #Like "input" scenarios allow you to donate various amount of points
-            decision = self.player.input_checking(input("> What is your decision... "))
-
-            if decision == "Yes":
-                results = scenario["results"][0]
-            else:
-                results = scenario["results"][1]
-
-            print(f"\"{results}\"")
-
-            self.library.resource_updater(self.player, scenario[decision])
-
-            alive = self.player.is_alive(self.player)
-
-            print("\n")
-
-            if not alive:
-=======
             while alive:
                 if os.name == "nt":
                     os.system("cls")
                 else:
                     os.system("clear")
 
->>>>>>> 0fb6296246fc1f1db81cc01528ddcbfc5ce8d30f
                 self.display.draw_display(self.player)
 
                 print("------------------------------------------------------------------------------------------")
-                scenario = self.library.situation_generator("constants/scenarios.json", "constants/characters.json")
+                ####Who's ever device this is, can be called working_build/constants/scenarios.json but if you're calling
+                ####Else dir should be constants/scenarios.json
+                scenario = self.library.situation_generator("working_build/constants/scenarios.json", "working_build/constants/characters.json")
                 print("------------------------------------------------------------------------------------------")
 
                 decision = self.player.input_checking(input("> What is your decision... "))
