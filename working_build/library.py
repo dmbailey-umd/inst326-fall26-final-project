@@ -2,6 +2,13 @@ import json
 import random
 
 class Library:
+    """
+    This class contains the methods to generate the scenario to be presented to
+    the player and update the resources for the player depending on how they
+    handle the scenario.
+    """
+    
+    
     def readFile(self,file_path:str):
         try:
             with open(file_path,"r",encoding="utf-8") as file:
@@ -32,23 +39,75 @@ class Library:
         return current_scenario
 
     def resource_updater(self, player, resource_updates):
+        """
+        Author: Ellie Fiedler
+        The purpose of this method is to update the reosuorces based on
+        the decision that the player makes to the scenario. This function also
+        checks that none of the resources go above 10 which is the max amount.
+        
+        Args:
+        - player (string): The player that is currently playing the game
+        - resource_updates (string): The name of the variable that holds
+        the contents of the json file where we retrieve the value to update each
+        resource by
+        
+        Side effects:
+        - Updates the values of the resources the character has when they make
+        a decision to a scenario
+        
+        Returns:
+        - Returns the updated values of each resource
+        """
+        
+        #Use dictionary comprehension to create a dictionary with the 
+        #value for each resource value of the player object
         resource_values = {
-            "people": player.people,
-            "money": player.money,
-            "army": player.army,
-            "church": player.church
+            resource : getattr(player, resource) 
+            for resource in ['people', 'money', 'army', 'church']
         }
-
+        
+        #Loop through the values from the json file and then update each resource
+        #with the correct value, making sure that the value in between 1 and 10
         for resource, value in resource_updates.items():
             resource_values[resource] += value
-            if resource_values[resource] > 10:
-                resource_values[resource] = 10
-            if resource_values[resource] <= 0:
+            if resource_values[resource] > 11:
+                resource_values[resource] = 11
+            if resource_values[resource] < 0:
                 resource_values[resource] = 0
-
+                
+    
+        #Update the values of the resources
         player.people = resource_values["people"]
         player.money = resource_values["money"]
         player.army = resource_values["army"]
         player.church = resource_values["church"]
         
+        #return the new value
         return resource_values
+    
+    def __str__(self):
+        """
+        Author: Ellie Fiedler
+        This function will give the informal string representation of the resources
+        
+        Returns:
+        - Return a string which is the informal representation of the resources
+        """
+        
+        return f"People: {self.people}\nMoney: {self.money}\nArmy: {self.army}\n Church: {self.people}"
+
+    def __repr__(self):
+        """
+        Author: Ellie Fiedler
+        This function will return the formal representation of the resources, 
+        appearing as a dictionary
+        
+        Returns:
+        - Returns a string which is the formal representation of the resources
+        """
+        
+        return f"""{{
+            "People": {self.people}
+            "Money": {self.money}
+            "Army": {self.army}
+            "Church": {self.church}}}"""

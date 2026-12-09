@@ -26,10 +26,15 @@
             "You spent MONEY on feeding your ARMY and PEOPLE. The Scraps were hard to come by but you manage to feed your people in these hard times."
         ],
         "Yes": {
+<<<<<<< HEAD
             "people": -4,
             "church":3,
             "money":-2,
             "army":-3
+=======
+            "people": -2,
+            "church":3 
+>>>>>>> 0fb6296246fc1f1db81cc01528ddcbfc5ce8d30f
         },
 
         "No": {
@@ -110,7 +115,7 @@
         "issue":"A foreign civilization requests to trade 3 MONEY for some Food and weapons. Do you agree to the trade?",
         "results":["The foreign nation is honored by your trade deal","The trade does not come through and the foreign nation feels offended."],
         "Yes":{
-            "money":-3,
+            "money":-2,
             "army":2,
             "people":3
         },
@@ -179,12 +184,12 @@
         ],
 
         "Yes": {
-            "army": -4,
+            "army": -2,
             "church":-2
         }, 
 
         "No": {
-            "army": -4,
+            "army": -2,
             "money": -2
         }
     }
@@ -208,7 +213,7 @@
         }, 
 
         "No": {
-            "church": -3,
+            "church": -2,
             "money": 2,
             "army": 1
         }
@@ -219,12 +224,33 @@
         "results":["You manage to capture the False Prophet","You ignore the calls for the false prophet. The false prophet damages your nation's church."],
         "Yes":{
             "church":1,
-            "gold":-1
+            "money":-1
         },
         "No":{
-            "church":-3
+            "church":-2
         }
 
+    },
+    {
+        "issue_title":"Holy War",
+        "issue": "Religious Conflcits arise and a civilization with another religion has invades your nation.\nBoth your armies clash and it ends in a draw.\nYou can trade civilization's goods with your neighbors for more gold.\nShould we recover from this invasion by trading with our Neighboring Civilization?",
+        "results": [
+            "You manage to defend yourselves from the enemies. Not only did you lose your army, you civilization loses some faith too . It's a miracle your nation is still alive...\nYou focus on feeding your PEOPLE but people start losing faith in the CHURCH", 
+            "You manage to defend yourselves from the invasion. But it still hurt a bit.\nYou instead to choose to focus your nation's CHURCH."
+        ],
+
+        "Yes": {
+            "army": -2,
+            "church":2,
+            "money":-2
+        }, 
+
+        "No": {
+            "army": -2,
+            "church":-2,
+            "people": 2
+        }
+<<<<<<< HEAD
     },
     {
         "issue_title":"Holy War",
@@ -245,25 +271,7 @@
             "church":-3,
             "people": 2
         }
-    },
-    {
-        "issue_title":"Holy War",
-        "issue": "Religious Conflcits arise and a civilization with another religion has invades your nation.\nBoth your armies clash and it ends in a draw.\nYou can trade civilization's goods with your neighbors for more gold.\nShould we recover from this invasion by trading with our Neighboring Civilization?",
-        "results": [
-            "You manage to defend yourselves from the enemies. Not only did you lose your army, you civilization loses some faith too . It's a miracle your nation is still alive...\nYou focus on feeding your PEOPLE but people start losing faith in the CHURCH", 
-            "You manage to defend yourselves from the invasion. But it still hurt a bit.\nYou instead to choose to focus your nation's CHURCH."
-        ],
-
-        "Yes": {
-            "army": -3,
-            "church":2,
-            "money":-3
-        }, 
-
-        "No": {
-            "army": -3,
-            "church":-3,
-            "people": 2
-        }
+=======
+>>>>>>> 0fb6296246fc1f1db81cc01528ddcbfc5ce8d30f
     }
 ]}
