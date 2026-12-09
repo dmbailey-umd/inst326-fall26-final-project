@@ -57,24 +57,23 @@ class Library:
         - Returns the updated values of each resource
         """
         
-        #Use a dictionary to store the initial values
+        #Use dictionary comprehension to create a dictionary with the 
+        #value for each resource value of the player object
         resource_values = {
-            "people": player.people,
-            "money": player.money,
-            "army": player.army,
-            "church": player.church
+            resource : getattr(player, resource) 
+            for resource in ['people', 'money', 'army', 'church']
         }
-
-        #Loop through the contents of the json file to find the proper update value
-        #Then check that the updated value is not >10 or <0
+        
+        #Loop through the values from the json file and then update each resource
+        #with the correct value, making sure that the value in between 1 and 10
         for resource, value in resource_updates.items():
             resource_values[resource] += value
-            resource_values[resource] = (
-                10 if resource_values[resource] > 10
-                else 1 if resource_values[resource] < 1
-                else resource_values[resource]
-            )
-            
+            if resource_values[resource] > 10:
+                resource_values[resource] = 10
+            if resource_values[resource] < 1:
+                resource_values[resource] = 1
+                
+    
         #Update the values of the resources
         player.people = resource_values["people"]
         player.money = resource_values["money"]
