@@ -75,4 +75,5 @@ class Player:
         if alive:
             player.score = player.score + 1
         else:
+            print(f"Game over! You survived {player.score} rounds.")
             return player.score
