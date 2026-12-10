@@ -70,10 +70,12 @@ class Main:
         if self.player.input_checking((input("> What is your decision... "))) == "No":
             return
 
+        # Loop while game is running
         while True:
             self.player = Player()
             alive = True
 
+            # Loop while player is alive
             while alive:
                 if os.name == "nt":
                     os.system("cls")
@@ -85,6 +87,7 @@ class Main:
                 print("------------------------------------------------------------------------------------------")
                 ####Who's ever device this is, can be called working_build/constants/scenarios.json but if you're calling
                 ####Else dir should be constants/scenarios.json
+                #### Okay, thanks. - Mac
                 scenario = self.library.situation_generator("working_build/constants/scenarios.json", "working_build/constants/characters.json")
                 print("------------------------------------------------------------------------------------------")
 
