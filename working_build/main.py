@@ -88,7 +88,9 @@ class Main:
                 ####Who's ever device this is, can be called working_build/constants/scenarios.json but if you're calling
                 ####Else dir should be constants/scenarios.json
                 #### Okay, thanks. - Mac
-                scenario = self.library.situation_generator("working_build/constants/scenarios.json", "working_build/constants/characters.json")
+
+                # scenario = self.library.situation_generator("working_build/constants/scenarios.json", "working_build/constants/characters.json")
+                scenario = self.library.situation_generator("constants/scenarios.json", "constants/characters.json")
                 print("------------------------------------------------------------------------------------------")
 
                 decision = self.player.input_checking(input("> What is your decision... "))
